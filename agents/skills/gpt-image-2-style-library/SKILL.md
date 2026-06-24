@@ -1,11 +1,11 @@
 ---
 name: gpt-image-2-style-library
-description: Choose GPT-Image2 / gpt-image-2 visual styles and industrial prompt templates from the awesome-gpt-image-2 style library. Use when an agent needs to create, rewrite, classify, or improve image-generation prompts with repository-backed templates, categories, style tags, scene tags, pitfalls, and example cases.
+description: Choose GPT-Image2 / gpt-image-2 visual styles and industrial prompt templates from the img2 style library. Use when an agent needs to create, rewrite, classify, or improve image-generation prompts with repository-backed templates, categories, style tags, scene tags, pitfalls, and example cases.
 ---
 
 # GPT-Image2 Style Library
 
-Use this skill to turn a user's image-generation intent into a production-ready GPT-Image2 prompt using the awesome-gpt-image-2 style library.
+Use this skill to turn a user's image-generation intent into a production-ready GPT-Image2 prompt using the img2 style library.
 
 ## Example Output
 

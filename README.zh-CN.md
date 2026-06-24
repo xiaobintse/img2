@@ -3,11 +3,11 @@
 <h3 align="center">Prompt as Code | GPT-Image2 工业级提示词引擎与模板库，400+ 个案例逆向工程，20+ 套工业级模板</h3>
 
 <p align="center">
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/forks/freestylefly/awesome-gpt-image-2?style=flat-square&color=green" alt="Forks"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/Cases-508-blueviolet?style=flat-square" alt="Cases"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/100%25-Original_AI_Rewritten-green?style=flat-square" alt="Original"></a>
-  <a href="https://github.com/sponsors/freestylefly"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ff69b4?style=flat-square" alt="Sponsor"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/github/stars/xiaobintse/img2?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/github/forks/xiaobintse/img2?style=flat-square&color=green" alt="Forks"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/badge/Cases-508-blueviolet?style=flat-square" alt="Cases"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/badge/100%25-Original_AI_Rewritten-green?style=flat-square" alt="Original"></a>
+  <a href="https://github.com/sponsors/xiaobintse"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ff69b4?style=flat-square" alt="Sponsor"></a>
 </p>
 
 <p align="center">
@@ -19,20 +19,20 @@
 
 ## 🌐 可视化网站
 
-访问 [gpt-image2.canghe.ai](https://gpt-image2.canghe.ai/) 可以用产品化方式浏览案例：查看大图、复制完整 Prompt、按风格或场景筛选、登录后测试生成，并快速跳回 GitHub 源案例。
+访问 [img2.img2.fnai.cc](https://img2.fnai.cc/) 可以用产品化方式浏览案例：查看大图、复制完整 Prompt、按风格或场景筛选、登录后测试生成，并快速跳回 GitHub 源案例。
 
 <p align="center">
-  <a href="https://gpt-image2.canghe.ai/">
+  <a href="https://img2.fnai.cc/">
     <img src="data/images/site-preview.png" alt="GPT-Image2 Gallery 网站预览" width="900">
   </a>
 </p>
 
 ## 公众号与交流群
 
-微信搜 **苍何** 或扫描下方二维码关注苍何公众号。加入 GPT-Image2 交流群，请关注后回复：**gpt-image-2交流群**。
+微信搜 **风男image2关键词模板** 或扫描下方二维码关注风男image2关键词模板公众号。加入 GPT-Image2 交流群，请关注后回复：**gpt-image-2交流群**。
 
 <p align="center">
-  <img src="data/images/wechat-community.jpg" alt="苍何微信交流群二维码" width="760">
+  <img src="data/images/wechat-community.jpg" alt="风男image2关键词模板微信交流群二维码" width="760">
 </p>
 
 ## ❤️ 赞助方
@@ -41,12 +41,12 @@
 
 | 赞助方 | 说明 |
 | ------ | ---- |
-| <a href="https://www.hiapi.ai/zh/register?aff=DzuH"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | 感谢 hiapi 赞助了本项目！hiapi 是聚焦 AI 图片/视频生成的 API 平台——GPT-Image-2 全系（文生图、图生图、1K–4K）加 Seedance、可灵、万相等视频模型，统一异步 API 通吃：提交任务拿 `task_id`，轮询或回调取结果，跑批不超时、换模型不改代码。生成结果转存自有 CDN 并**支持持久化存储**——图片/视频链接长期有效、随时回取，免去自行下载备份。原生 Remote MCP 与 Agent Skills，一行接入 Claude Code、Cursor。中文界面与文档、支持微信支付，按量付费无月费，新用户注册即送 $1（约 50 张图）。通过此[注册链接](https://www.hiapi.ai/zh/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2)即可开用。 |
+| <a href="https://www.hiapi.ai/zh/register?aff=DzuH"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | 感谢 hiapi 赞助了本项目！hiapi 是聚焦 AI 图片/视频生成的 API 平台——GPT-Image-2 全系（文生图、图生图、1K–4K）加 Seedance、可灵、万相等视频模型，统一异步 API 通吃：提交任务拿 `task_id`，轮询或回调取结果，跑批不超时、换模型不改代码。生成结果转存自有 CDN 并**支持持久化存储**——图片/视频链接长期有效、随时回取，免去自行下载备份。原生 Remote MCP 与 Agent Skills，一行接入 Claude Code、Cursor。中文界面与文档、支持微信支付，按量付费无月费，新用户注册即送 $1（约 50 张图）。通过此[注册链接](https://www.hiapi.ai/zh/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=img2)即可开用。 |
 | <a href="https://apimart.ai/register?aff=oQgzUQ"><img src="data/images/sponsors/apimart.jpg" alt="APIMart" width="240"></a> | 感谢 APIMart 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 `$0.006/张`，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过此[注册链接](https://apimart.ai/register?aff=oQgzUQ)注册即可开用。 |
 | <a href="https://doloffer.com/friend/HuHEKQOk"><img src="data/images/sponsors/doloffer.jpg" alt="DolOffer" width="240"></a> | 感谢 DolOffer 对本项目的支持！DolOffer 是一个专注于数字产品推荐与优惠分享的平台，帮助用户快速发现值得关注的工具、服务和限时福利。平台提供 YouTube Premium、Claude、ChatGPT Plus、Spotify、Apple Music 等多种热门订阅服务，价格低至官方价的 3 折甚至更低，正版稳定，售后无忧。现在通过我们的[专属链接注册](https://doloffer.com/friend/HuHEKQOk)，并在充值时输入优惠码 `AI8888`，即可额外享受 9 折优惠。 |
 | <a href="https://pptoken.cc/"><img src="data/images/sponsors/pptoken.png" alt="PPToken" width="240"></a> | 项目赞助方。PPToken 提供 ChatGPT、Claude、Gemini 等主流 AI 模型的 API 中转和 Key 分发能力，支持低延迟、高可用、按量付费和灵活订阅。 |
 | <a href="https://ciyuan.today/"><img src="data/images/sponsors/ciyuan-api.jpg" alt="词元 API" width="240"></a> | 项目赞助方。词元 API 是一个面向开发者的 AI 聚合平台，提供稳定、低延迟的大模型 API 服务，也支持本项目持续探索 GPT Image 2 的实用工作流。 |
-| <a href="https://github.com/sponsors/freestylefly"><img src="https://img.shields.io/badge/GitHub%20Sponsors-freestylefly-ff69b4?style=for-the-badge" alt="GitHub Sponsors" width="240"></a> | 社区赞助入口。GitHub Sponsors 将用于持续采集案例、维护网站、整理工业级模板与 Agent Skill。 |
+| <a href="https://github.com/sponsors/xiaobintse"><img src="https://img.shields.io/badge/GitHub%20Sponsors-xiaobintse-ff69b4?style=for-the-badge" alt="GitHub Sponsors" width="240"></a> | 社区赞助入口。GitHub Sponsors 将用于持续采集案例、维护网站、整理工业级模板与 Agent Skill。 |
 
 <a name="section-vision"></a>
 
@@ -230,7 +230,7 @@ GPT-Image2 全量开放后，AI 画图从“能不能出图”变成了“能不
 
 仓库内提供了 agent skill，用同一份风格库数据为 Claude Code、Codex 等 Agent 选择 GPT-Image2 模板、分类、风格和场景标签。
 
-包地址：[npm](https://www.npmjs.com/package/gpt-image-2-style-library) / [GitHub Packages](https://github.com/freestylefly/awesome-gpt-image-2/pkgs/npm/gpt-image-2-style-library)
+包地址：[npm](https://www.npmjs.com/package/gpt-image-2-style-library) / [GitHub Packages](https://github.com/xiaobintse/img2/pkgs/npm/gpt-image-2-style-library)
 
 <p align="center">
   <img src="agents/skills/gpt-image-2-style-library/assets/city-life-system-map.png" alt="使用 GPT-Image2 风格库 skill 生成的城市生命系统图谱示例" width="760">
@@ -243,13 +243,13 @@ GPT-Image2 全量开放后，AI 画图从“能不能出图”变成了“能不
 推荐给 Claude Code、Codex、Cursor，以及其他 [`skills`](https://www.npmjs.com/package/skills) 支持的本地 Agent：
 
 ```bash
-npx skills add freestylefly/awesome-gpt-image-2 --skill gpt-image-2-style-library --agent claude-code codex --global --yes --copy
+npx skills add xiaobintse/img2 --skill gpt-image-2-style-library --agent claude-code codex --global --yes --copy
 ```
 
 安装到所有支持的本地 Agent：
 
 ```bash
-npx skills add freestylefly/awesome-gpt-image-2 --global --all --copy
+npx skills add xiaobintse/img2 --global --all --copy
 ```
 
 ### Claude Code 插件市场
@@ -257,8 +257,8 @@ npx skills add freestylefly/awesome-gpt-image-2 --global --all --copy
 在 Claude Code 中运行：
 
 ```text
-/plugin marketplace add freestylefly/awesome-gpt-image-2
-/plugin install gpt-image-2-style-library@awesome-gpt-image-2
+/plugin marketplace add xiaobintse/img2
+/plugin install gpt-image-2-style-library@img2
 ```
 
 ### npm CLI
@@ -279,8 +279,8 @@ npx gpt-image-2-style-library install all
 从 GitHub Packages 安装：
 
 ```bash
-npm login --scope=@freestylefly --registry=https://npm.pkg.github.com
-npm install -g @freestylefly/gpt-image-2-style-library --registry=https://npm.pkg.github.com
+npm login --scope=@xiaobintse --registry=https://npm.pkg.github.com
+npm install -g @xiaobintse/gpt-image-2-style-library --registry=https://npm.pkg.github.com
 gpt-image-2-style-library install all
 ```
 
@@ -314,7 +314,7 @@ SUPABASE_SERVICE_ROLE_KEY=
 SUPER_ADMIN_EMAILS=2689458656@qq.com,canghe0818@gmail.com
 CIYUAN_API_KEY=
 CIYUAN_BASE_URL=https://ciyuan.today
-APP_URL=https://gpt-image2.canghe.ai
+APP_URL=https://img2.fnai.cc
 STRIPE_SECRET_KEY=
 STRIPE_WEBHOOK_SECRET=
 VITE_GA_MEASUREMENT_ID=
@@ -331,14 +331,14 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 - 将 [`supabase/migrations/20260512090000_google_account_center.sql`](supabase/migrations/20260512090000_google_account_center.sql) 应用到 Supabase 项目，添加账户用量统计和超级管理员强制扣积分逻辑。
 - 将 [`supabase/migrations/20260512143000_pricing_admin_metrics.sql`](supabase/migrations/20260512143000_pricing_admin_metrics.sql) 应用到 Supabase 项目，更新 `$5 / 300 credits` 价格体系，并添加管理员数据看板指标。
 - 将 [`supabase/migrations/20260515090000_case_favorites.sql`](supabase/migrations/20260515090000_case_favorites.sql) 应用到 Supabase 项目，添加用户案例收藏表。
-- 在 Supabase Auth Redirect URLs 里加入 `https://gpt-image2.canghe.ai`，以及 `http://127.0.0.1:5173` 等本地开发地址。
+- 在 Supabase Auth Redirect URLs 里加入 `https://img2.fnai.cc`，以及 `http://127.0.0.1:5173` 等本地开发地址。
 - 在 Supabase Dashboard 填入 Google OAuth 凭据并启用 Google Provider。
 - 如需强制只允许 Google 登录，可以在 Supabase Auth settings 里关闭 Email Provider。
 - `SUPABASE_SERVICE_ROLE_KEY` 只放在 Vercel Environment Variables 这类服务端环境里。
-- 配置 Stripe Checkout Webhook：`https://gpt-image2.canghe.ai/api/billing/webhook`。
+- 配置 Stripe Checkout Webhook：`https://img2.fnai.cc/api/billing/webhook`。
 - Stripe Webhook 订阅 `checkout.session.completed`、`invoice.payment_succeeded`、`customer.subscription.updated`、`customer.subscription.deleted`。
 - `STRIPE_SECRET_KEY` 和 `STRIPE_WEBHOOK_SECRET` 只放在 Vercel Environment Variables 这类服务端环境里。
-- 为 `gpt-image2.canghe.ai` 创建 GA4 property，把 measurement ID 填到 `VITE_GA_MEASUREMENT_ID`，把数字版 property ID 填到 `GA4_PROPERTY_ID`。
+- 为 `img2.img2.fnai.cc` 创建 GA4 property，把 measurement ID 填到 `VITE_GA_MEASUREMENT_ID`，把数字版 property ID 填到 `GA4_PROPERTY_ID`。
 - 创建 Google OAuth Web Client，Authorized redirect URI 填 `http://localhost:8080/oauth2callback`，然后把 `GOOGLE_ANALYTICS_CLIENT_ID` 和 `GOOGLE_ANALYTICS_CLIENT_SECRET` 写入本地 `.env.local`。
 - 运行 `npm run ga4:oauth`，打开脚本生成的授权链接，同意 `analytics.readonly` 权限，把回跳 URL 粘贴回终端，再把得到的 `GOOGLE_ANALYTICS_REFRESH_TOKEN` 作为 Sensitive 环境变量加到 Vercel。
 
@@ -388,7 +388,7 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 品牌叙事、分解结构和商业化呈现结合得比较完整，适合作为“信息图 + 品牌视觉”混合参考。
 [查看完整案例](docs/gallery-part-2.md#case-310)
 
-### 苍何新增实测
+### 风男image2关键词模板新增实测
 
 <table>
   <tr>
@@ -502,7 +502,7 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 
 ## Star 趋势图
 
-[![Star History Chart](https://api.star-history.com/svg?repos=freestylefly/awesome-gpt-image-2&type=Date)](https://star-history.com/#freestylefly/awesome-gpt-image-2&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xiaobintse/img2&type=Date)](https://star-history.com/#xiaobintse/img2&Date)
 
 ## 📜 开源协议
 

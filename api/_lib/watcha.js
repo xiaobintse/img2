@@ -199,7 +199,7 @@ export function normalizeWatchaUser(data) {
 }
 
 export function watchaFallbackEmail(userId) {
-  return `watcha-${String(userId).replace(/[^a-zA-Z0-9_-]/g, '')}@watcha.gpt-image2.canghe.ai`;
+  return `watcha-${String(userId).replace(/[^a-zA-Z0-9_-]/g, '')}@watcha.img2.img2.fnai.cc`;
 }
 
 export function watchaUserMetadata(user) {

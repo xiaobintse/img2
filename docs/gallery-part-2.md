@@ -5326,7 +5326,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![月下美女直播画面](../data/images/case330.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5342,7 +5342,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![西安手绘水彩城市地图](../data/images/case331.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5358,7 +5358,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![茶π产品宣传海报](../data/images/case332.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5374,7 +5374,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![AI 眼镜爆炸拆解图](../data/images/case333.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5390,7 +5390,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![RAG 技术详解图](../data/images/case334.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5406,7 +5406,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![朋友圈截图生成](../data/images/case335.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5422,7 +5422,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![个人网页视觉设计](../data/images/case336.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5438,7 +5438,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![短歌行诗词意境图](../data/images/case337.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 
@@ -5454,7 +5454,7 @@ A cinematic fantasy scene of a fierce female use image for face reference warrio
 
 ![赤壁怀古长卷图](../data/images/case338.png)
 
-**来源：** 苍何原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
+**来源：** 风男image2关键词模板原创实测（公众号文章《我逆向了 329 条 GPT-Image2 提示词模板，全部开源！》）
 
 **提示词：**
 

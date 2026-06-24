@@ -3,10 +3,10 @@
 <h3 align="center">Prompt as Code | GPT-Image2 産業レベルのプロンプトエンジンとテンプレートライブラリ、400+ 件のリバースエンジニアリング事例、20+ 種の実務向けテンプレート</h3>
 
 <p align="center">
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/forks/freestylefly/awesome-gpt-image-2?style=flat-square&color=green" alt="Forks"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/Cases-484-blueviolet?style=flat-square" alt="Cases"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/100%25-Original_AI_Rewritten-green?style=flat-square" alt="Original"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/github/stars/xiaobintse/img2?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/github/forks/xiaobintse/img2?style=flat-square&color=green" alt="Forks"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/badge/Cases-484-blueviolet?style=flat-square" alt="Cases"></a>
+  <a href="https://github.com/xiaobintse/img2"><img src="https://img.shields.io/badge/100%25-Original_AI_Rewritten-green?style=flat-square" alt="Original"></a>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 
 ## 🌐 ビジュアル Web サイト
 
-[gpt-image2.canghe.ai](https://gpt-image2.canghe.ai/) では、プロダクトとして整備された体験でギャラリーを閲覧できます。大きなプレビューの確認、プロンプト全文のコピー、スタイルやシナリオによる絞り込み、Google ログイン後の生成テスト、GitHub 上の元ケースへの移動ができます。
+[img2.img2.fnai.cc](https://img2.fnai.cc/) では、プロダクトとして整備された体験でギャラリーを閲覧できます。大きなプレビューの確認、プロンプト全文のコピー、スタイルやシナリオによる絞り込み、Google ログイン後の生成テスト、GitHub 上の元ケースへの移動ができます。
 
 <p align="center">
-  <a href="https://gpt-image2.canghe.ai/">
+  <a href="https://img2.fnai.cc/">
     <img src="data/images/site-preview.png" alt="GPT-Image2 Gallery Web サイトのプレビュー" width="900">
   </a>
 </p>
 
 ## WeChat 公式アカウント
 
-WeChat で **苍何(Canghe)** を検索するか、下の QR カードをスキャンしてください。GPT-Image2 コミュニティグループに参加するには、公式アカウントをフォローしたうえで中国語で **gpt-image-2交流群**(GPT-Image-2 交流グループ)と返信してください。
+WeChat で **风男image2关键词模板(Canghe)** を検索するか、下の QR カードをスキャンしてください。GPT-Image2 コミュニティグループに参加するには、公式アカウントをフォローしたうえで中国語で **gpt-image-2交流群**(GPT-Image-2 交流グループ)と返信してください。
 
 <p align="center">
-  <img src="data/images/wechat-community.jpg" alt="苍何 WeChat コミュニティ QR カード" width="760">
+  <img src="data/images/wechat-community.jpg" alt="风男image2关键词模板 WeChat コミュニティ QR カード" width="760">
 </p>
 
 ## ❤️ スポンサー
@@ -40,12 +40,12 @@ WeChat で **苍何(Canghe)** を検索するか、下の QR カードをスキ�
 
 | スポンサー | 説明 |
 | ---------- | ---- |
-| <a href="https://www.hiapi.ai/zh/register?aff=DzuH"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | hiapi による本プロジェクトへのサポートに感謝します。hiapi は AI 画像/動画生成 API プラットフォームで、GPT-Image-2（テキストから画像、画像編集、1K–4K）に加えて Seedance、Kling、Wan などの動画モデルも、ひとつの統一非同期 API で扱えます。タスクを送信して `task_id` を受け取り、ポーリングまたはコールバックで結果を取得でき、バッチ処理でもタイムアウトしにくく、モデル変更時もコードを書き換えずに対応できます。生成結果は hiapi 独自 CDN に保存され、**永続ストレージ**に対応しているため、画像/動画 URL を長期的に利用でき、急いで自分でダウンロードしてバックアップする必要がありません。Remote MCP と Agent Skills をネイティブに備え、Claude Code と Cursor にそのまま接続できます。中国語 UI とドキュメント、WeChat Pay、従量課金、月額料金なし。新規ユーザーには $1 の無料クレジット（約 50 枚分）が付与されます。[こちらから登録](https://www.hiapi.ai/zh/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2)して利用を始められます。 |
+| <a href="https://www.hiapi.ai/zh/register?aff=DzuH"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | hiapi による本プロジェクトへのサポートに感謝します。hiapi は AI 画像/動画生成 API プラットフォームで、GPT-Image-2（テキストから画像、画像編集、1K–4K）に加えて Seedance、Kling、Wan などの動画モデルも、ひとつの統一非同期 API で扱えます。タスクを送信して `task_id` を受け取り、ポーリングまたはコールバックで結果を取得でき、バッチ処理でもタイムアウトしにくく、モデル変更時もコードを書き換えずに対応できます。生成結果は hiapi 独自 CDN に保存され、**永続ストレージ**に対応しているため、画像/動画 URL を長期的に利用でき、急いで自分でダウンロードしてバックアップする必要がありません。Remote MCP と Agent Skills をネイティブに備え、Claude Code と Cursor にそのまま接続できます。中国語 UI とドキュメント、WeChat Pay、従量課金、月額料金なし。新規ユーザーには $1 の無料クレジット（約 50 枚分）が付与されます。[こちらから登録](https://www.hiapi.ai/zh/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=img2)して利用を始められます。 |
 | <a href="https://apimart.ai/register?aff=oQgzUQ"><img src="data/images/sponsors/apimart.jpg" alt="APIMart" width="240"></a> | APIMart による本プロジェクトへのサポートに感謝します。APIMart は AI 画像/動画生成に特化した低価格 API プラットフォームで、GPT-Image-2 を `$0.006/image` から利用でき、1 ドルで 160 枚以上の画像を生成できます。画像と動画をひとつの非同期 API で扱い、タスク送信後に ID を受け取り、ポーリングまたはコールバックで結果を取得できます。数万枚規模のバッチ生成でもタイムアウトを抑え、モデル変更時もコードを書き換えずに対応できます。従量課金で月額料金はありません。[こちらから登録](https://apimart.ai/register?aff=oQgzUQ)して利用を始められます。 |
 | <a href="https://doloffer.com/friend/HuHEKQOk"><img src="data/images/sponsors/doloffer.jpg" alt="DolOffer" width="240"></a> | DolOffer による本プロジェクトへのサポートに感謝します。DolOffer は、デジタル製品のおすすめとお得情報の共有に特化したプラットフォームで、注目すべきツール、サービス、期間限定特典を素早く見つける手助けをします。YouTube Premium、Claude、ChatGPT Plus、Spotify、Apple Music などの人気サブスクリプションを、公式価格の 3 割程度またはそれ以下で利用できる場合があり、正規で安定したサービスと安心できるサポートを提供します。[専用リンク](https://doloffer.com/friend/HuHEKQOk)から登録し、チャージ時にクーポンコード `AI8888` を入力すると、さらに 10% オフになります。 |
 | <a href="https://pptoken.cc/"><img src="data/images/sponsors/pptoken.png" alt="PPToken" width="240"></a> | プロジェクトスポンサー。PPToken は ChatGPT、Claude、Gemini など主要 AI モデル向けの API リレーとキー配布を提供し、低遅延、高可用性、従量課金、柔軟なサブスクリプションに対応しています。 |
 | <a href="https://ciyuan.today/"><img src="data/images/sponsors/ciyuan-api.jpg" alt="Ciyuan API" width="240"></a> | プロジェクトスポンサー。Ciyuan API は、安定した低遅延の大規模モデル API サービスを提供する AI 集約プラットフォームで、本プロジェクトの GPT Image 2 ワークフロー探索を支援しています。 |
-| <a href="https://github.com/sponsors/freestylefly"><img src="https://img.shields.io/badge/GitHub%20Sponsors-freestylefly-ff69b4?style=for-the-badge" alt="GitHub Sponsors" width="240"></a> | コミュニティスポンサー窓口。GitHub Sponsors は、事例収集、Web サイト保守、産業レベルテンプレートの整理、Agent Skill 更新の継続に使われます。 |
+| <a href="https://github.com/sponsors/xiaobintse"><img src="https://img.shields.io/badge/GitHub%20Sponsors-xiaobintse-ff69b4?style=for-the-badge" alt="GitHub Sponsors" width="240"></a> | コミュニティスポンサー窓口。GitHub Sponsors は、事例収集、Web サイト保守、産業レベルテンプレートの整理、Agent Skill 更新の継続に使われます。 |
 
 <a name="section-vision"></a>
 
@@ -229,7 +229,7 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
 
 このリポジトリには、Web サイトと同じデータを使って GPT-Image2 のスタイル、テンプレート、カテゴリ、シーンタグを選定するための Agent Skill が含まれています。
 
-パッケージリンク：[npm](https://www.npmjs.com/package/gpt-image-2-style-library) / [GitHub Packages](https://github.com/freestylefly/awesome-gpt-image-2/pkgs/npm/gpt-image-2-style-library)
+パッケージリンク：[npm](https://www.npmjs.com/package/gpt-image-2-style-library) / [GitHub Packages](https://github.com/xiaobintse/img2/pkgs/npm/gpt-image-2-style-library)
 
 <p align="center">
   <img src="agents/skills/gpt-image-2-style-library/assets/city-life-system-map.png" alt="GPT-Image2 Style Library Skill で生成した都市生命システムマップ" width="760">
@@ -242,13 +242,13 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
 Claude Code、Codex、Cursor、および [`skills`](https://www.npmjs.com/package/skills) が対応するその他のツールには、次の方法を推奨します。
 
 ```bash
-npx skills add freestylefly/awesome-gpt-image-2 --skill gpt-image-2-style-library --agent claude-code codex --global --yes --copy
+npx skills add xiaobintse/img2 --skill gpt-image-2-style-library --agent claude-code codex --global --yes --copy
 ```
 
 対応するすべてのローカル Agent にインストールする場合：
 
 ```bash
-npx skills add freestylefly/awesome-gpt-image-2 --global --all --copy
+npx skills add xiaobintse/img2 --global --all --copy
 ```
 
 ### Claude Code Plugin Marketplace
@@ -256,8 +256,8 @@ npx skills add freestylefly/awesome-gpt-image-2 --global --all --copy
 Claude Code 内で次のコマンドを実行します。
 
 ```text
-/plugin marketplace add freestylefly/awesome-gpt-image-2
-/plugin install gpt-image-2-style-library@awesome-gpt-image-2
+/plugin marketplace add xiaobintse/img2
+/plugin install gpt-image-2-style-library@img2
 ```
 
 ### npm CLI
@@ -278,8 +278,8 @@ npx gpt-image-2-style-library install all
 GitHub Packages からインストールする場合：
 
 ```bash
-npm login --scope=@freestylefly --registry=https://npm.pkg.github.com
-npm install -g @freestylefly/gpt-image-2-style-library --registry=https://npm.pkg.github.com
+npm login --scope=@xiaobintse --registry=https://npm.pkg.github.com
+npm install -g @xiaobintse/gpt-image-2-style-library --registry=https://npm.pkg.github.com
 gpt-image-2-style-library install all
 ```
 
@@ -313,7 +313,7 @@ SUPABASE_SERVICE_ROLE_KEY=
 SUPER_ADMIN_EMAILS=2689458656@qq.com,canghe0818@gmail.com
 CIYUAN_API_KEY=
 CIYUAN_BASE_URL=https://ciyuan.today
-APP_URL=https://gpt-image2.canghe.ai
+APP_URL=https://img2.fnai.cc
 STRIPE_SECRET_KEY=
 STRIPE_WEBHOOK_SECRET=
 VITE_GA_MEASUREMENT_ID=
@@ -330,14 +330,14 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 - [`supabase/migrations/20260512090000_google_account_center.sql`](supabase/migrations/20260512090000_google_account_center.sql) を適用し、アカウント利用サマリーとスーパー管理者向けの強制クレジット課金を追加します。
 - [`supabase/migrations/20260512143000_pricing_admin_metrics.sql`](supabase/migrations/20260512143000_pricing_admin_metrics.sql) を適用し、`$5 / 300 credits` のカタログを更新して管理ダッシュボード指標を追加します。
 - [`supabase/migrations/20260515090000_case_favorites.sql`](supabase/migrations/20260515090000_case_favorites.sql) を適用し、ユーザーごとのケースお気に入り機能を追加します。
-- Supabase Auth の Redirect URLs に `https://gpt-image2.canghe.ai` と、`http://127.0.0.1:5173` などのローカル開発 URL を追加します。
+- Supabase Auth の Redirect URLs に `https://img2.fnai.cc` と、`http://127.0.0.1:5173` などのローカル開発 URL を追加します。
 - Supabase Dashboard に Google OAuth 認証情報を追加したうえで Google Provider を有効化します。
 - Google ログインのみに制限したい場合は、Supabase Auth settings で Email Provider を無効化します。
 - `SUPABASE_SERVICE_ROLE_KEY` は Vercel Environment Variables などのサーバーサイド環境にのみ保存してください。
-- Stripe Checkout の Webhook URL に `https://gpt-image2.canghe.ai/api/billing/webhook` を設定します。
+- Stripe Checkout の Webhook URL に `https://img2.fnai.cc/api/billing/webhook` を設定します。
 - Stripe Webhook で `checkout.session.completed`、`invoice.payment_succeeded`、`customer.subscription.updated`、`customer.subscription.deleted` を購読します。
 - `STRIPE_SECRET_KEY` と `STRIPE_WEBHOOK_SECRET` は、サーバーサイドの Vercel Environment Variables にのみ保存してください。
-- `gpt-image2.canghe.ai` 用の GA4 property を作成し、Measurement ID を `VITE_GA_MEASUREMENT_ID` に、数値の property ID を `GA4_PROPERTY_ID` に設定します。
+- `img2.img2.fnai.cc` 用の GA4 property を作成し、Measurement ID を `VITE_GA_MEASUREMENT_ID` に、数値の property ID を `GA4_PROPERTY_ID` に設定します。
 - Google OAuth Web Client を作成し、Authorized redirect URI に `http://localhost:8080/oauth2callback` を設定したうえで、`GOOGLE_ANALYTICS_CLIENT_ID` と `GOOGLE_ANALYTICS_CLIENT_SECRET` をローカルの `.env.local` に追加します。
 - `npm run ga4:oauth` を実行し、生成された URL を開いて `analytics.readonly` 権限を承認し、コールバック URL をターミナルへ貼り付けます。その後、返された `GOOGLE_ANALYTICS_REFRESH_TOKEN` を Vercel の Sensitive 環境変数として追加します。
 
@@ -387,7 +387,7 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 ブランドナラティブ、構造分解、商業的プレゼンテーションを強く組み合わせた事例です。「インフォグラフィック + ブランドビジュアル」の参考として有用です。
 [ケース全体を見る](docs/gallery-part-2.md#case-310)
 
-### 苍何(Canghe)による新規テスト
+### 风男image2关键词模板(Canghe)による新規テスト
 
 <table>
   <tr>
@@ -547,7 +547,7 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=freestylefly/awesome-gpt-image-2&type=Date)](https://star-history.com/#freestylefly/awesome-gpt-image-2&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xiaobintse/img2&type=Date)](https://star-history.com/#xiaobintse/img2&Date)
 
 ## 📜 ライセンス
 

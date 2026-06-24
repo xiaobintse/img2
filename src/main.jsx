@@ -37,9 +37,9 @@ import { isSupabaseConfigured, supabase } from './supabaseClient';
 import wechatCommunityImage from './assets/wechat-community.jpg';
 import skillExampleImage from '../agents/skills/gpt-image-2-style-library/assets/city-life-system-map.png';
 
-const fallbackRepoUrl = 'https://github.com/freestylefly/awesome-gpt-image-2';
-const sponsorUrl = 'https://apimart.ai/register?aff=oQgzUQ';
-const membershipUrl = 'https://canghe.ai/membership/';
+const fallbackRepoUrl = 'https://github.com/xiaobintse/img2';
+const sponsorUrl = 'https://img2.fnai.cc';
+const membershipUrl = 'https://img2.fnai.cc/membership/';
 const gaMeasurementId = import.meta.env.VITE_GA_MEASUREMENT_ID;
 const watchaLogoUrl =
   'https://watcha.tos-cn-beijing.volces.com/products/logo/1752064513_guan-cha-insights.png?x-tos-process=image/resize,w_720/format,webp';
@@ -2462,7 +2462,7 @@ function SkillSection({ language, repoUrl }) {
   const t = copy[language];
   const [commandCopied, setCommandCopied] = useState(false);
   const installCommand =
-    'npx skills add freestylefly/awesome-gpt-image-2 --skill gpt-image-2-style-library --agent claude-code codex --global --yes --copy';
+    'npx skills add xiaobintse/img2 --skill gpt-image-2-style-library --agent claude-code codex --global --yes --copy';
   const skillSourceUrl = `${repoUrl}/tree/main/agents/skills/gpt-image-2-style-library`;
   const npmUrl = 'https://www.npmjs.com/package/gpt-image-2-style-library';
 

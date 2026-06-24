@@ -23,13 +23,13 @@ jobs:
         with:
           node-version: 22
           registry-url: https://npm.pkg.github.com
-          scope: '@freestylefly'
+          scope: '@xiaobintse'
 
       - name: Publish scoped package
         working-directory: agents/skills/gpt-image-2-style-library
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          npm pkg set name=@freestylefly/gpt-image-2-style-library
+          npm pkg set name=@xiaobintse/gpt-image-2-style-library
           npm pkg set publishConfig.registry=https://npm.pkg.github.com
           npm publish --registry=https://npm.pkg.github.com
